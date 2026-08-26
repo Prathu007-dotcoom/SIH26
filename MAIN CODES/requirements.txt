@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+joblib
+cryptography
+scikit-learn
+SQLAlchemy
+openpyxl
+xlrd
